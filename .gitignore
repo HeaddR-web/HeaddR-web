@@ -1,0 +1,5 @@
+_prozess/
+werkzeug/
+_alt/
+.DS_Store
+.env*

@@ -3,3 +3,4 @@ werkzeug/
 _alt/
 .DS_Store
 .env*
+show-repos/

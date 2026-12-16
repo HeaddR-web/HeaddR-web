@@ -8,7 +8,7 @@ Ich bin Business Analyst aus Ingolstadt und baue KI-Automatisierungen. Erst klä
 
 ### [Rechnungsversand: im Einsatz an einer Tankstelle](https://github.com/HeaddR-web/rechnungs-versand)
 
-**Früher:** jede Monatsrechnung einzeln ausdrucken, falten und per Brief verschicken.<br>
+**Früher:** jede Monatsrechnung einzeln ausdrucken, falten und per Brief verschicken, geschätzt 3 Minuten pro Rechnung.<br>
 **Seit Dezember 2026:** Rechnungen als Ordner aus der Kasse ziehen, im Programm auswählen, senden.
 
 Das Werkzeug ordnet jede PDF dem richtigen Kunden zu und schickt ihm eine Mail. Was nicht eindeutig ist, bleibt liegen, und nichts geht von selbst doppelt raus.

@@ -8,7 +8,10 @@ Ich bin Business Analyst aus Ingolstadt und baue KI-Automatisierungen. Erst klä
 
 ### [Rechnungsversand: im Einsatz an einer Tankstelle](https://github.com/HeaddR-web/rechnungs-versand)
 
-Eine Tankstelle verschickt damit seit Dezember 2026 ihre Monatsrechnungen. Das Werkzeug liest die Kundennummer aus der PDF, ordnet den Empfänger zu und schickt je Rechnung eine Mail. Was nicht eindeutig ist, bleibt liegen, und nichts geht von selbst doppelt raus.
+**Früher:** jede Monatsrechnung einzeln ausdrucken, falten und per Brief verschicken.<br>
+**Seit Dezember 2026:** Rechnungen als Ordner aus der Kasse ziehen, im Programm auswählen, senden.
+
+Das Werkzeug ordnet jede PDF dem richtigen Kunden zu und schickt ihm eine Mail. Was nicht eindeutig ist, bleibt liegen, und nichts geht von selbst doppelt raus.
 
 <a href="https://github.com/HeaddR-web/rechnungs-versand"><img src="assets/rechnungsversand.png" width="100%" alt="Ergebnis eines Versands: drei Rechnungen gesendet, eine Adresse abgelehnt, eine unklar, weil die Verbindung abgerissen ist."></a>
 

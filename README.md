@@ -4,7 +4,15 @@
 
 Ich bin Business Analyst aus Ingolstadt und baue KI-Automatisierungen. Erst kläre ich, wie ein Ablauf wirklich läuft (Anforderungen nach IREB, Modell in BPMN 2.0), dann automatisiere ich ihn mit n8n, Python und KI-Agenten. Bevor es jemand benutzt, wird es getestet.
 
-**Im Einsatz:** Eine Tankstelle verschickt mit meinem Python-Werkzeug jeden Monat die Rechnungen an ihre Stationskunden. Es liest die Kundennummer aus der PDF, ordnet den Empfänger zu und schickt je Rechnung eine Mail. Ein Protokoll verhindert doppelten Versand, eingebettete E-Rechnungsdaten (ZUGFeRD) bleiben unverändert.
+&nbsp;
+
+### [Rechnungsversand: im Einsatz an einer Tankstelle](https://github.com/HeaddR-web/rechnungs-versand)
+
+Eine Tankstelle verschickt damit seit Dezember 2026 ihre Monatsrechnungen. Das Werkzeug liest die Kundennummer aus der PDF, ordnet den Empfänger zu und schickt je Rechnung eine Mail. Was nicht eindeutig ist, bleibt liegen, und nichts geht von selbst doppelt raus.
+
+<a href="https://github.com/HeaddR-web/rechnungs-versand"><img src="assets/rechnungsversand.png" width="100%" alt="Ergebnis eines Versands: drei Rechnungen gesendet, eine Adresse abgelehnt, eine unklar, weil die Verbindung abgerissen ist."></a>
+
+<sub>Demo mit erfundenen Firmen und Attrappen-Mailserver.</sub>
 
 &nbsp;
 
@@ -42,7 +50,7 @@ Sammelt Stellen im Umkreis, von der Bundesagentur für Arbeit und direkt von den
 - **Kundenwebsites:** Astro-Seiten mit messendem Qualitäts-Gate, live zum Beispiel [3ddib.de](https://www.3ddib.de).
 - **[Website-Security-Check](https://github.com/HeaddR-web/website-security-check):** Skill für autorisierte Prüfungen, jeder Befund mit Beleg.
 
-<sub>Code von Kunden- und Firmenprojekten bleibt privat. Eine Demo zeige ich gern im Gespräch.</sub>
+<sub>Code aus anderen Kunden- und Firmenprojekten bleibt privat. Eine Demo zeige ich gern im Gespräch.</sub>
 
 &nbsp;
 

@@ -2,21 +2,45 @@
   <img src="assets/prozess-token.svg" width="100%" alt="Kim-Noah Kämpf, Business Analyst. Ein Prozess läuft von der Anforderung über BPMN und Workflow bis zur automatischen Prüfung.">
 </p>
 
-Ich bin Business Analyst aus Ingolstadt. Mein Handwerk ist, einen Ablauf erst sauber zu verstehen (Anforderungen nach IREB, Modell in BPMN 2.0) und ihn dann so weit zu automatisieren, wie es sich lohnt: mit n8n, Python und KI-Agenten. Was ich baue, prüfe ich mit Tests, bevor es jemand benutzt.
+Ich bin Business Analyst aus Ingolstadt und baue KI-Automatisierungen. Erst kläre ich, wie ein Ablauf wirklich läuft (Anforderungen nach IREB, Modell in BPMN 2.0), dann automatisiere ich ihn mit n8n, Python und KI-Agenten. Bevor es jemand benutzt, wird es getestet.
+
+**Im Einsatz:** Eine Tankstelle verschickt mit meinem Python-Werkzeug jeden Monat die Rechnungen an ihre Stationskunden. Es liest die Kundennummer aus der PDF, ordnet den Empfänger zu und schickt je Rechnung eine Mail. Ein Protokoll verhindert doppelten Versand, eingebettete E-Rechnungsdaten (ZUGFeRD) bleiben unverändert.
 
 &nbsp;
 
-### Fallstudien
+### [RAG-Chatbot, der Rollen kennt](https://github.com/HeaddR-web/rag-chatbot-lokal)
 
-| | Problem | Lösung | Stand |
-|---|---|---|---|
-| **01&nbsp;·&nbsp;Rechnungsversand** | Eine Tankstelle verschickt jeden Monat Rechnungen an ihre Stationskunden. | Python-Werkzeug: liest die Kundennummer aus der PDF, ordnet den Empfänger zu und verschickt je Rechnung eine Mail. Eingebettete E-Rechnungsdaten (ZUGFeRD) bleiben unverändert. Ein Protokoll verhindert doppelten Versand. | im Einsatz |
-| **02&nbsp;·&nbsp;RAG-Chatbot** | Firmenwissen steckt in Ordnern, und Chatbots erfinden Antworten. | Läuft komplett lokal, antwortet nur aus den Unterlagen und sucht je Rolle nur in erlaubten Ordnern. Automatischer Prüfer: 30 von 30 Fragen richtig, 5 von 5 Wissenslücken abgelehnt (kleines Prüfset, erfundene Firma). [Zum Repo →](https://github.com/HeaddR-web/rag-chatbot-lokal) | öffentlich |
-| **03&nbsp;·&nbsp;Agentic Workspace** | KI-Assistenten vergessen Regeln und prüfen sich nicht selbst. | Arbeitsumgebung für Claude Code mit eigenen Agenten, Skills, Prüf-Hooks, zeitgesteuerten Läufen und Gegenlesen durch ein zweites Modell. Ausgewählte Werkzeuge daraus sind öffentlich. [Zum Repo →](https://github.com/HeaddR-web/agentic-workspace) | läuft täglich |
-| **04&nbsp;·&nbsp;JobRadar** | Viele Stellen kleiner Firmen stehen in keinem Jobportal. | Findet Firmen im Umkreis über OpenStreetMap, durchsucht ihre Karriereseiten und bewertet Treffer gegen ein Profil. Eigene Testsuite gegen SSRF und Regressionen. [Zum Repo →](https://github.com/HeaddR-web/kmu-jobradar) | öffentlich |
-| **05&nbsp;·&nbsp;Ausschreibungs-Scout** | Ein Beratungsteam sichtet täglich Vergabeportale von Hand. | Web-Tool, entstanden in einer internen KI-Taskforce: holt Ausschreibungen aus mehreren öffentlichen Portalen, bewertet ihre Relevanz von 0 bis 100 und gibt dem Team einen gemeinsamen Bearbeitungsstatus. | Projekt beim Arbeitgeber |
-| **06&nbsp;·&nbsp;Kundenwebsites** | Kleine Betriebe brauchen schnelle, rechtssichere Seiten. | Astro-Seiten mit messendem Qualitäts-Gate (Performance, SEO, Barrierefreiheit), z.&nbsp;B. [3ddib.de](https://www.3ddib.de). | live |
-| **07&nbsp;·&nbsp;Website-Security-Check** | Sicherheitschecks liefern Vermutungen statt Belegen. | Deutschsprachiger Skill für autorisierte Website-Prüfungen mit belegten Befunden. [Zum Repo →](https://github.com/HeaddR-web/website-security-check) | öffentlich |
+Monteur und Chef stellen dieselbe Frage, nur der Chef bekommt die Antwort. Läuft komplett lokal und sagt lieber „weiß ich nicht“, als etwas zu erfinden.
+
+<a href="https://github.com/HeaddR-web/rag-chatbot-lokal"><img src="assets/rag-rollen.gif" width="100%" alt="Aufnahme des Chatbots: Der Monteur fragt nach dem Materialaufschlag und bekommt keine Auskunft, der Chef bekommt auf dieselbe Frage die Zahlen samt Quelle."></a>
+
+<sub>Automatischer Prüfer: 30 von 30 Fragen richtig, 5 von 5 Wissenslücken abgelehnt. Kleines Prüfset, erfundene Firma. Aufnahme in 1,5-facher Geschwindigkeit.</sub>
+
+&nbsp;
+
+### [Agentic Workspace: KI-Agenten, denen ich nicht glaube](https://github.com/HeaddR-web/agentic-workspace)
+
+Agenten melden gern „fertig“, bevor es stimmt. Meine Werkzeuge messen nach, bevor ich es übernehme. Läuft täglich in meiner eigenen Arbeitsumgebung.
+
+<a href="https://github.com/HeaddR-web/agentic-workspace"><img src="assets/beleg-check.png" width="100%" alt="Ein Agent meldet drei Schritte als erledigt. Die Messung bestätigt einen, einer ist falsch, einer ließ sich nicht messen."></a>
+
+&nbsp;
+
+### [JobRadar: Stellen kleiner Firmen, die man sonst übersieht](https://github.com/HeaddR-web/kmu-jobradar)
+
+Sammelt Stellen im Umkreis, von der Bundesagentur für Arbeit und direkt von den Karriereseiten kleiner Firmen, und bewertet jede gegen ein Profil.
+
+<a href="https://github.com/HeaddR-web/kmu-jobradar"><img src="assets/jobradar.png" width="100%" alt="Job-Screener von JobRadar mit sieben erfundenen Stellen und ihrer Bewertung in Prozent"></a>
+
+<sub>Demo-Modus mit erfundenen Firmen, die Bewertung rechnet echt.</sub>
+
+&nbsp;
+
+### Außerdem
+
+- **Ausschreibungs-Scout:** Web-Tool aus einer internen KI-Taskforce beim Arbeitgeber. Sammelt Ausschreibungen aus mehreren Portalen und bewertet ihre Relevanz von 0 bis 100.
+- **Kundenwebsites:** Astro-Seiten mit messendem Qualitäts-Gate, live zum Beispiel [3ddib.de](https://www.3ddib.de).
+- **[Website-Security-Check](https://github.com/HeaddR-web/website-security-check):** Skill für autorisierte Prüfungen, jeder Befund mit Beleg.
 
 <sub>Code von Kunden- und Firmenprojekten bleibt privat. Eine Demo zeige ich gern im Gespräch.</sub>
 

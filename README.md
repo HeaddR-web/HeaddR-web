@@ -15,7 +15,7 @@ Das Werkzeug ordnet jede PDF dem richtigen Kunden zu und schickt ihm eine Mail. 
 
 <a href="https://github.com/HeaddR-web/rechnungs-versand"><img src="assets/rechnungsversand.png" width="100%" alt="Ergebnis eines Versands: drei Rechnungen gesendet, eine Adresse abgelehnt, eine unklar, weil die Verbindung abgerissen ist."></a>
 
-<sub>Demo mit erfundenen Firmen und Attrappen-Mailserver.</sub>
+<sub>Bild: die neue Fassung 1.11.4 mit E-Rechnung, Demo mit erfundenen Firmen und Attrappen-Mailserver.</sub>
 
 &nbsp;
 

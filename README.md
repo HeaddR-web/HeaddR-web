@@ -33,7 +33,7 @@ Monteur und Chef stellen dieselbe Frage, nur der Chef bekommt die Antwort. Läuf
 
 Agenten melden gern „fertig“, bevor es stimmt. Meine Werkzeuge messen nach, bevor ich es übernehme. Läuft täglich in meiner eigenen Arbeitsumgebung.
 
-<a href="https://github.com/HeaddR-web/agentic-workspace"><img src="assets/beleg-check.png" width="100%" alt="Ein Agent meldet drei Schritte als erledigt. Die Messung bestätigt einen, einer ist falsch, einer ließ sich nicht messen."></a>
+<a href="https://github.com/HeaddR-web/agentic-workspace"><img src="assets/beleg-check.gif" width="100%" alt="Ein Agent meldet drei Schritte als erledigt. Die Messung bestätigt einen, einer ist falsch, einer ließ sich nicht messen."></a>
 
 &nbsp;
 

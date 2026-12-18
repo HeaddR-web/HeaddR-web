@@ -13,7 +13,7 @@ Ich bin Business Analyst aus Ingolstadt und baue KI-Automatisierungen. Erst klä
 
 Das Werkzeug ordnet jede PDF dem richtigen Kunden zu und schickt ihm eine Mail. Was nicht eindeutig ist, bleibt liegen, und nichts geht von selbst doppelt raus.
 
-<a href="https://github.com/HeaddR-web/rechnungs-versand"><img src="assets/rechnungsversand.png" width="100%" alt="Ergebnis eines Versands: drei Rechnungen gesendet, eine Adresse abgelehnt, eine unklar, weil die Verbindung abgerissen ist."></a>
+<a href="https://github.com/HeaddR-web/rechnungs-versand"><img src="assets/rechnungsversand-ergebnis.png" width="100%" alt="Ergebnis eines Versands: drei Rechnungen gesendet, eine Adresse abgelehnt, eine unklar, weil die Verbindung abgerissen ist."></a>
 
 <sub>Bild: die neue Fassung 1.11.4 mit E-Rechnung, Demo mit erfundenen Firmen und Attrappen-Mailserver.</sub>
 

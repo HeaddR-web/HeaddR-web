@@ -13,7 +13,7 @@ Ich bin Business Analyst aus Ingolstadt und baue KI-Automatisierungen. Erst klä
 
 Das Werkzeug ordnet jede PDF dem richtigen Kunden zu und schickt ihm eine Mail. Was nicht eindeutig ist, bleibt liegen, und nichts geht von selbst doppelt raus.
 
-<a href="https://github.com/HeaddR-web/rechnungs-versand"><img src="assets/rechnungsversand-ergebnis.png" width="100%" alt="Ergebnis eines Versands: drei Rechnungen gesendet, eine Adresse abgelehnt, eine unklar, weil die Verbindung abgerissen ist."></a>
+<a href="https://github.com/HeaddR-web/rechnungs-versand"><img src="assets/plakat-rechnungsversand.png" width="100%" alt="Ergebnis eines Versands: drei Rechnungen gesendet, eine Adresse abgelehnt, eine unklar, weil die Verbindung abgerissen ist."></a>
 
 <sub>Bild: die neue Fassung 1.11.4 mit E-Rechnung, Demo mit erfundenen Firmen und Attrappen-Mailserver.</sub>
 
@@ -23,7 +23,7 @@ Das Werkzeug ordnet jede PDF dem richtigen Kunden zu und schickt ihm eine Mail. 
 
 Monteur und Chef stellen dieselbe Frage, nur der Chef bekommt die Antwort. Läuft komplett lokal und sagt lieber „weiß ich nicht“, als etwas zu erfinden.
 
-<a href="https://github.com/HeaddR-web/rag-chatbot-lokal"><img src="assets/rag-rollen.gif" width="100%" alt="Aufnahme des Chatbots: Der Monteur fragt nach dem Materialaufschlag und bekommt keine Auskunft, der Chef bekommt auf dieselbe Frage die Zahlen samt Quelle."></a>
+<a href="https://github.com/HeaddR-web/rag-chatbot-lokal"><img src="assets/plakat-rag.gif" width="100%" alt="Aufnahme des Chatbots: Der Monteur fragt nach dem Materialaufschlag und bekommt keine Auskunft, der Chef bekommt auf dieselbe Frage die Zahlen samt Quelle."></a>
 
 <sub>Automatischer Prüfer: 30 von 30 Fragen richtig, 5 von 5 Wissenslücken abgelehnt. Kleines Prüfset, erfundene Firma. Aufnahme in 1,5-facher Geschwindigkeit.</sub>
 
@@ -33,7 +33,7 @@ Monteur und Chef stellen dieselbe Frage, nur der Chef bekommt die Antwort. Läuf
 
 Agenten melden gern „fertig“, bevor es stimmt. Meine Werkzeuge messen nach, bevor ich es übernehme. Läuft täglich in meiner eigenen Arbeitsumgebung.
 
-<a href="https://github.com/HeaddR-web/agentic-workspace"><img src="assets/beleg-check.gif" width="100%" alt="Ein Agent meldet drei Schritte als erledigt. Die Messung bestätigt einen, einer ist falsch, einer ließ sich nicht messen."></a>
+<a href="https://github.com/HeaddR-web/agentic-workspace"><img src="assets/plakat-beleg-check.gif" width="100%" alt="Ein Agent meldet drei Schritte als erledigt. Die Messung bestätigt einen, einer ist falsch, einer ließ sich nicht messen."></a>
 
 &nbsp;
 
@@ -41,7 +41,7 @@ Agenten melden gern „fertig“, bevor es stimmt. Meine Werkzeuge messen nach, 
 
 Sammelt Stellen im Umkreis, von der Bundesagentur für Arbeit und direkt von den Karriereseiten kleiner Firmen, und bewertet jede gegen ein Profil.
 
-<a href="https://github.com/HeaddR-web/kmu-jobradar"><img src="assets/jobradar.png" width="100%" alt="Job-Screener von JobRadar mit sieben erfundenen Stellen und ihrer Bewertung in Prozent"></a>
+<a href="https://github.com/HeaddR-web/kmu-jobradar"><img src="assets/plakat-jobradar.png" width="100%" alt="Job-Screener von JobRadar mit sieben erfundenen Stellen und ihrer Bewertung in Prozent"></a>
 
 <sub>Demo-Modus mit erfundenen Firmen, die Bewertung rechnet echt.</sub>
 

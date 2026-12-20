@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/prozess-token.svg" width="100%" alt="Kim-Noah Kämpf, Business Analyst. Ein Prozess läuft von der Anforderung über BPMN und Workflow bis zur automatischen Prüfung.">
+  <img src="assets/kopf-prozess.svg" width="100%" alt="Kim-Noah Kämpf, Business Analyst. Ein Prozess läuft von der Anforderung über BPMN und Workflow bis zur automatischen Prüfung.">
 </p>
 
 Ich bin Business Analyst aus Ingolstadt und baue KI-Automatisierungen. Erst kläre ich, wie ein Ablauf wirklich läuft (Anforderungen nach IREB, Modell in BPMN 2.0), dann automatisiere ich ihn mit n8n, Python und KI-Agenten. Bevor es jemand benutzt, wird es getestet.

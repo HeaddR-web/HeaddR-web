@@ -57,7 +57,6 @@ Die Firmen im Bild sind erfunden, die Bewertung ist echt gerechnet.
 
 - **Ausschreibungs-Scout:** sammelt Ausschreibungen aus mehreren Portalen und bewertet ihre Relevanz von 0 bis 100. Entstanden in einer internen KI-Taskforce beim Arbeitgeber.
 - **Kundenwebsites** mit Astro, zum Beispiel [3ddib.de](https://www.3ddib.de).
-- **[Website-Security-Check](https://github.com/HeaddR-web/website-security-check):** Skill für Prüfungen mit Erlaubnis, jeder Befund mit Beleg.
 
 Code aus Kunden- und Firmenprojekten bleibt privat. Eine Demo zeige ich gern im Gespräch.
 

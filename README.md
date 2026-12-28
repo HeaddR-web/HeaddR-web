@@ -3,15 +3,15 @@
   <img src="assets/kopf-b.gif" width="100%" alt="Lose Rechnungen fliegen durcheinander und legen sich zum Namen Kim-Noah Kämpf zusammen.">
 </picture>
 
-Ich bin Business Analyst in Ingolstadt. Hier liegen Programme, die ich mit KI gebaut habe. Drei davon kann man ohne Installation [im Browser ausprobieren](https://headdr-web.github.io). Alle Firmen in den Beispielen sind erfunden.
+Ich bin Business Analyst in Ingolstadt. Hier liegen Programme, die ich mit KI gebaut habe. Drei davon kann man ohne Installation [im Browser ausprobieren](https://headdr-web.github.io/projekte). Alle Firmen in den Beispielen sind erfunden.
 
-[Ausprobieren](https://headdr-web.github.io) · [LinkedIn](https://www.linkedin.com/in/kim-noah-k%C3%A4mpf/)
+[Ausprobieren](https://headdr-web.github.io/projekte) · [LinkedIn](https://www.linkedin.com/in/kim-noah-k%C3%A4mpf/)
 
 ## [Rechnungsversand für eine Tankstelle](https://github.com/HeaddR-web/rechnungs-versand)
 
 Die Tankstelle hat jede Monatsrechnung ausgedruckt, gefaltet und mit der Post verschickt, geschätzt drei Minuten pro Stück. Jetzt liest das Programm die PDFs aus der Kasse und sucht zu jeder den passenden Kunden. Danach gehen sie per Mail raus. Was nicht eindeutig ist, bleibt liegen. Die erste Fassung ist seit Dezember 2026 im Einsatz.
 
-<a href="https://headdr-web.github.io/#rechnungsversand"><img src="assets/rechnungsversand.png" width="100%" alt="Oberfläche des Programms: fünf Rechnungen sind bereit zum Senden, ein neuer Kunde muss noch angelegt werden."></a>
+<a href="https://headdr-web.github.io/projekte/#rechnungsversand"><img src="assets/rechnungsversand.png" width="100%" alt="Oberfläche des Programms: fünf Rechnungen sind bereit zum Senden, ein neuer Kunde muss noch angelegt werden."></a>
 
 ## [Kundenanfragen lesen mit n8n](https://github.com/HeaddR-web/anfrage-eingang-n8n)
 
@@ -23,7 +23,7 @@ Ein Malerbetrieb bekommt eine Anfrage, eine KI trägt die Angaben in ein Formula
 
 Rückmeldungen zu einer Website kommen gern als „das da oben ist zu klein“. Mit Klebezettel klickt man auf die Stelle und schreibt die Anmerkung direkt dorthin. Der Zettel findet seine Stelle wieder, auch wenn die Seite umgebaut wird.
 
-<a href="https://headdr-web.github.io/#zettel"><img src="assets/klebezettel.gif" width="75%" alt="Eine Anmerkung wird an einen Satz geheftet. Die Abschnitte werden umsortiert, der Zettel wandert mit."></a>
+<a href="https://headdr-web.github.io/projekte/#zettel"><img src="assets/klebezettel.gif" width="75%" alt="Eine Anmerkung wird an einen Satz geheftet. Die Abschnitte werden umsortiert, der Zettel wandert mit."></a>
 
 ## [Chatbot für interne Firmenunterlagen](https://github.com/HeaddR-web/rag-chatbot-lokal)
 

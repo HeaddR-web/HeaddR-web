@@ -1,4 +1,4 @@
-Schriften im SVG assets/kopf-prozess.svg (eingebettet als woff2):
+Schriften in den Bildern dieses Ordners:
 
 Archivo: Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
 IBM Plex Mono: Copyright 2017 IBM Corp. (https://github.com/IBM/plex)

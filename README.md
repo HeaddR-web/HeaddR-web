@@ -11,7 +11,7 @@ Ich bin Business Analyst in Ingolstadt. Hier liegen Programme, die ich mit KI ge
 
 Die Tankstelle hat jede Monatsrechnung ausgedruckt, gefaltet und mit der Post verschickt, geschätzt drei Minuten pro Stück. Jetzt liest das Programm die PDFs aus der Kasse und sucht zu jeder den passenden Kunden. Danach gehen sie per Mail raus. Was nicht eindeutig ist, bleibt liegen. Die erste Fassung ist seit Dezember 2026 im Einsatz.
 
-<a href="https://headdr-web.github.io/projekte/#rechnungsversand"><img src="assets/rechnungsversand.png" width="100%" alt="Oberfläche des Programms: fünf Rechnungen sind bereit zum Senden, ein neuer Kunde muss noch angelegt werden."></a>
+<a href="https://headdr-web.github.io/projekte/#rechnungsversand"><img src="assets/rechnungsversand.gif" width="100%" alt="Oberfläche des Programms: Fünf Rechnungen werden geprüft und verschickt, danach steht zu jeder, ob sie angekommen ist."></a>
 
 ## [Kundenanfragen lesen mit n8n](https://github.com/HeaddR-web/anfrage-eingang-n8n)
 

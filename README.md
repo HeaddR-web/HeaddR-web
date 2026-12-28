@@ -5,7 +5,7 @@
 
 Ich bin Business Analyst in Ingolstadt. Hier liegen Programme, die ich mit KI gebaut habe. Drei davon kann man ohne Installation [im Browser ausprobieren](https://headdr-web.github.io/projekte). Alle Firmen in den Beispielen sind erfunden.
 
-[Ausprobieren](https://headdr-web.github.io/projekte) · [LinkedIn](https://www.linkedin.com/in/kim-noah-k%C3%A4mpf/)
+[Ausprobieren](https://headdr-web.github.io/projekte) · [LinkedIn](https://www.linkedin.com/in/kim-noah-k%C3%A4mpf/) · [Impressum](https://headdr-web.github.io/projekte/impressum.html)
 
 ## [Rechnungsversand für eine Tankstelle](https://github.com/HeaddR-web/rechnungs-versand)
 

@@ -1,77 +1,50 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/banner-schmal.svg">
-  <img src="assets/banner-breit.svg" width="100%" alt="Kim-Noah Kämpf, Business Analyst. Ein Prozess läuft von der Anforderung über BPMN und Workflow bis zur automatischen Prüfung.">
+  <source media="(max-width: 600px)" srcset="assets/kopf-s.gif">
+  <img src="assets/kopf-b.gif" width="100%" alt="Lose Rechnungen fliegen durcheinander und legen sich zum Namen Kim-Noah Kämpf zusammen.">
 </picture>
 
-Ich bin Business Analyst in Ingolstadt. Ich kläre, wie ein Ablauf wirklich läuft, und automatisiere ihn dann mit n8n, Python und KI-Agenten.
+Ich bin Business Analyst in Ingolstadt. Hier liegen Programme, die ich mit KI gebaut habe. Drei davon kann man ohne Installation [im Browser ausprobieren](https://headdr-web.github.io). Alle Firmen in den Beispielen sind erfunden.
 
-[LinkedIn](https://www.linkedin.com/in/kim-noah-k%C3%A4mpf/) · Deutsch und Englisch
+[Ausprobieren](https://headdr-web.github.io) · [LinkedIn](https://www.linkedin.com/in/kim-noah-k%C3%A4mpf/)
 
-&nbsp;
+## [Rechnungsversand für eine Tankstelle](https://github.com/HeaddR-web/rechnungs-versand)
 
-### [Rechnungsversand für eine Tankstelle](https://github.com/HeaddR-web/rechnungs-versand)
+Die Tankstelle hat jede Monatsrechnung ausgedruckt, gefaltet und mit der Post verschickt, geschätzt drei Minuten pro Stück. Jetzt liest das Programm die PDFs aus der Kasse und sucht zu jeder den passenden Kunden. Danach gehen sie per Mail raus. Was nicht eindeutig ist, bleibt liegen. Die erste Fassung ist seit Dezember 2026 im Einsatz.
 
-Früher wurde jede Monatsrechnung ausgedruckt, gefaltet und per Brief verschickt, geschätzt drei Minuten pro Stück. Seit Dezember 2026 kommen die Rechnungen als Ordner aus der Kasse, werden im Programm ausgewählt und per Mail gesendet.
+<a href="https://headdr-web.github.io/#rechnungsversand"><img src="assets/rechnungsversand.png" width="100%" alt="Oberfläche des Programms: fünf Rechnungen sind bereit zum Senden, ein neuer Kunde muss noch angelegt werden."></a>
 
-<a href="https://github.com/HeaddR-web/rechnungs-versand"><picture><source media="(max-width: 600px)" srcset="assets/projekt-rechnungsversand-schmal.png"><img src="assets/projekt-rechnungsversand.png" width="100%" alt="Ergebnis eines Versands: drei Rechnungen gesendet, eine Adresse abgelehnt, eine unklar, weil die Verbindung abgebrochen ist."></picture></a>
+## [Kundenanfragen lesen mit n8n](https://github.com/HeaddR-web/anfrage-eingang-n8n)
 
-Das Programm ordnet jede PDF dem richtigen Kunden zu. Was nicht eindeutig ist, bleibt liegen, und nichts geht von selbst doppelt raus.
+Ein Malerbetrieb bekommt eine Anfrage, eine KI trägt die Angaben in ein Formular ein. KI erfindet dabei manchmal etwas. Deshalb sucht das Programm jede Angabe noch einmal im Text und fragt nach, wenn sie dort nicht steht. Den Prozess gibt es auch als BPMN-Modell. Der Ablauf ist noch nicht im Einsatz.
 
-<sub>Im Bild: Fassung 1.11.4 als Demo mit erfundenen Firmen, ohne echten Mailversand.</sub>
+<a href="https://github.com/HeaddR-web/anfrage-eingang-n8n"><img src="assets/n8n.png" width="100%" alt="Der Ablauf in n8n mit den Abschnitten Eingang, Lesen und Ablage."></a>
 
-&nbsp;
+## [Klebezettel für Websites](https://github.com/HeaddR-web/klebezettel)
 
-### [Chatbot, der Rollen kennt](https://github.com/HeaddR-web/rag-chatbot-lokal)
+Rückmeldungen zu einer Website kommen gern als „das da oben ist zu klein“. Mit Klebezettel klickt man auf die Stelle und schreibt die Anmerkung direkt dorthin. Der Zettel findet seine Stelle wieder, auch wenn die Seite umgebaut wird.
 
-<a href="https://github.com/HeaddR-web/rag-chatbot-lokal"><img src="assets/projekt-rag.png" align="right" width="360" alt="Monteur und Chef fragen nach dem Aufschlag auf Material. Der Monteur bekommt keine Auskunft, der Chef bekommt die Zahlen."></a>
+<a href="https://headdr-web.github.io/#zettel"><img src="assets/klebezettel.gif" width="75%" alt="Eine Anmerkung wird an einen Satz geheftet. Die Abschnitte werden umsortiert, der Zettel wandert mit."></a>
 
-Monteur und Chef stellen dieselbe Frage, aber nur der Chef bekommt die Zahlen. Der Bot durchsucht für jede Rolle nur die Ordner, die sie sehen darf. Steht dort nichts, sagt er das.
+## [Chatbot für interne Firmenunterlagen](https://github.com/HeaddR-web/rag-chatbot-lokal)
 
-Er läuft komplett auf dem eigenen Rechner.
+Mitarbeitende fragen, der Chatbot antwortet aus den Unterlagen der Firma. Jede Person bekommt nur Auskunft aus Ordnern, die sie auch öffnen darf. Alles läuft auf dem eigenen Rechner. In meinem kleinen Prüfset waren 30 von 30 Antworten richtig.
 
-Im Test waren 30 von 30 Fragen richtig, und 5 von 5 Wissenslücken hat er erkannt. Das Prüfset ist klein und die Firma erfunden.
+<a href="https://github.com/HeaddR-web/rag-chatbot-lokal"><img src="assets/chatbot.png" width="75%" alt="Der Monteur bekommt auf die Frage nach dem Materialaufschlag keine Auskunft, der Chef bekommt die Zahlen."></a>
 
-<br clear="both">
+## [JobRadar](https://github.com/HeaddR-web/kmu-jobradar)
 
-### [Prüfwerkzeuge für KI-Agenten](https://github.com/HeaddR-web/agentic-workspace)
+Kleine Firmen schreiben Stellen oft nur auf ihre eigene Website. JobRadar sucht Firmen im Umkreis und liest ihre Karriereseiten. Zu jeder Stelle steht dabei, wie gut sie zum eigenen Profil passt.
 
-<a href="https://github.com/HeaddR-web/agentic-workspace"><img src="assets/projekt-beleg-check.png" align="right" width="360" alt="Ein Agent meldet drei Schritte als erledigt. Einer ist belegt, einer nicht, einer ließ sich nicht messen."></a>
+<a href="https://github.com/HeaddR-web/kmu-jobradar"><img src="assets/jobradar.png" width="100%" alt="Liste mit Stellen, Firma, Ort und Bewertung in Prozent."></a>
 
-KI-Agenten melden oft „fertig“, bevor es stimmt. Meine Werkzeuge messen jede Meldung nach, bevor ich das Ergebnis übernehme.
+## Außerdem
 
-Ich nutze sie täglich in meiner eigenen Arbeitsumgebung.
+- [Prüfwerkzeuge für KI-Agenten](https://github.com/HeaddR-web/agentic-workspace) führen zu jeder „erledigt“-Meldung einen Test aus. Ich benutze sie täglich.
+- Ein Ausschreibungs-Scout sammelt Ausschreibungen aus mehreren Portalen und bewertet sie. Er ist in einer KI-Taskforce bei meinem Arbeitgeber entstanden, der Code ist nicht öffentlich.
+- Kundenwebsites, zum Beispiel [3ddib.de](https://www.3ddib.de).
 
-<br clear="both">
+## Wie ich arbeite
 
-### [JobRadar](https://github.com/HeaddR-web/kmu-jobradar)
+Ich kläre den Ablauf und lege fest, was das Programm tun soll und was es nie tun darf. Den Code schreibt überwiegend Claude Code. Ich prüfe das Ergebnis und entscheide, ob es in den Einsatz geht.
 
-<a href="https://github.com/HeaddR-web/kmu-jobradar"><img src="assets/projekt-jobradar.png" align="right" width="360" alt="Liste mit vier erfundenen Firmen, ihrem Ort und einer Bewertung zwischen 60 und 96 Prozent."></a>
-
-Findet Stellen im Umkreis, bei der Bundesagentur für Arbeit und direkt auf den Karriereseiten kleiner Firmen. Jede Stelle wird gegen ein Profil bewertet.
-
-Die Firmen im Bild sind erfunden, die Bewertung ist echt gerechnet.
-
-<br clear="both">
-
-### Weitere Arbeiten
-
-- **Ausschreibungs-Scout:** sammelt Ausschreibungen aus mehreren Portalen und bewertet ihre Relevanz von 0 bis 100. Entstanden in einer internen KI-Taskforce beim Arbeitgeber.
-- **Kundenwebsites** mit Astro, zum Beispiel [3ddib.de](https://www.3ddib.de).
-
-Code aus Kunden- und Firmenprojekten bleibt privat. Eine Demo zeige ich gern im Gespräch.
-
-### So arbeite ich mit KI
-
-Ich arbeite täglich mit Claude Code. Problem, Regeln und Abnahmekriterien kommen von mir, den Code schreibt überwiegend die KI.
-
-- **Ablauf zuerst:** Vor dem Code steht fest, was passieren soll und was nie passieren darf.
-- **Tests mit Gegenprobe:** Ich lasse den Code absichtlich kaputt machen. Der Test muss das merken.
-- **Zweites Modell:** Codex liest gegen, was Claude gebaut hat.
-- **Freigabe:** Über Geld, Daten und alles, was nach außen geht, entscheidet ein Mensch.
-
-### Werkzeuge und Zertifikate
-
-**Analyse:** Requirements Engineering, BPMN 2.0, Use Cases, Workshop-Moderation, PMO<br>
-**Automatisierung:** n8n, Python, Claude Code, Codex, RAG, Ollama, GitHub Actions<br>
-**Web:** Astro, HTML/CSS, SEO, Barrierefreiheit<br>
-**Zertifikate:** CPRE Foundation Level (IREB), Professional Scrum Master I, Professional Scrum Product Owner I, Generative AI (LinkedIn Learning)
+Ich arbeite vor allem mit n8n, Python, Claude Code und BPMN 2.0. Zertifikate: IREB CPRE Foundation Level, Professional Scrum Master I, Professional Scrum Product Owner I.

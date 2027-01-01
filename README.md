@@ -1,50 +1,55 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/kopf-s.gif">
-  <img src="assets/kopf-b.gif" width="100%" alt="Lose Rechnungen fliegen durcheinander und legen sich zum Namen Kim-Noah Kämpf zusammen.">
-</picture>
+# Kim-Noah Kämpf
 
-Ich bin Business Analyst in Ingolstadt. Hier liegen Programme, die ich mit KI gebaut habe. Drei davon kann man ohne Installation [im Browser ausprobieren](https://headdr-web.github.io/projekte). Alle Firmen in den Beispielen sind erfunden.
+Business Analyst in Ingolstadt. Ich baue Programme mit KI. Drei davon kann man ohne Installation [im Browser ausprobieren](https://headdr-web.github.io/projekte/).
 
-[Ausprobieren](https://headdr-web.github.io/projekte) · [LinkedIn](https://www.linkedin.com/in/kim-noah-k%C3%A4mpf/) · [Impressum](https://headdr-web.github.io/projekte/impressum.html)
-
-## [Rechnungsversand für eine Tankstelle](https://github.com/HeaddR-web/rechnungs-versand)
-
-Die Tankstelle hat jede Monatsrechnung ausgedruckt, gefaltet und mit der Post verschickt, geschätzt drei Minuten pro Stück. Jetzt liest das Programm die PDFs aus der Kasse und sucht zu jeder den passenden Kunden. Danach gehen sie per Mail raus. Was nicht eindeutig ist, bleibt liegen. Die erste Fassung ist seit Dezember 2026 im Einsatz.
+**[Programme ausprobieren](https://headdr-web.github.io/projekte/)** · [LinkedIn](https://www.linkedin.com/in/kim-noah-k%C3%A4mpf/) · [Impressum](https://headdr-web.github.io/projekte/impressum.html)
 
 <a href="https://headdr-web.github.io/projekte/#rechnungsversand"><img src="assets/rechnungsversand.gif" width="100%" alt="Oberfläche des Programms: Fünf Rechnungen werden geprüft und verschickt, danach steht zu jeder, ob sie angekommen ist."></a>
 
-## [Kundenanfragen lesen mit n8n](https://github.com/HeaddR-web/anfrage-eingang-n8n)
+### [Rechnungsversand für eine Tankstelle](https://github.com/HeaddR-web/rechnungs-versand)
 
-Ein Malerbetrieb bekommt eine Anfrage, eine KI trägt die Angaben in ein Formular ein. KI erfindet dabei manchmal etwas. Deshalb sucht das Programm jede Angabe noch einmal im Text und fragt nach, wenn sie dort nicht steht. Den Prozess gibt es auch als BPMN-Modell. Der Ablauf ist noch nicht im Einsatz.
+Die Tankstelle hat jede Monatsrechnung gedruckt und mit der Post verschickt. Jetzt ordnet das Programm jede PDF dem richtigen Kunden zu und verschickt sie per Mail. Was nicht eindeutig ist, bleibt liegen. Im Einsatz seit Dezember 2026.
 
-<a href="https://github.com/HeaddR-web/anfrage-eingang-n8n"><img src="assets/n8n.png" width="100%" alt="Der Ablauf in n8n mit den Abschnitten Eingang, Lesen und Ablage."></a>
+## Zertifikate
 
-## [Klebezettel für Websites](https://github.com/HeaddR-web/klebezettel)
+<a href="https://headdr-web.github.io/projekte/#cpre"><img src="assets/cpre.png" width="32%" alt="Zertifikat CPRE Foundation Level"></a> <a href="https://headdr-web.github.io/projekte/#psm"><img src="assets/psm.png" width="32%" alt="Zertifikat Professional Scrum Master I"></a> <a href="https://headdr-web.github.io/projekte/#pspo"><img src="assets/pspo.png" width="32%" alt="Zertifikat Professional Scrum Product Owner I"></a>
 
-Rückmeldungen zu einer Website kommen gern als „das da oben ist zu klein“. Mit Klebezettel klickt man auf die Stelle und schreibt die Anmerkung direkt dorthin. Der Zettel findet seine Stelle wieder, auch wenn die Seite umgebaut wird.
+- **CPRE Foundation Level**, IREB, September 2025
+- **Professional Scrum Master I**, Scrum.org, Dezember 2025 ([nachprüfen](https://scrum.org/certificates/1277938))
+- **Professional Scrum Product Owner I**, Scrum.org, Dezember 2025 ([nachprüfen](https://scrum.org/certificates/1278278))
+- Weiterbildung: Claude Code 101 und Claude Code in Action, Anthropic, Dezember 2026
 
-<a href="https://headdr-web.github.io/projekte/#zettel"><img src="assets/klebezettel.gif" width="75%" alt="Eine Anmerkung wird an einen Satz geheftet. Die Abschnitte werden umsortiert, der Zettel wandert mit."></a>
+## Weitere Programme
 
-## [Chatbot für interne Firmenunterlagen](https://github.com/HeaddR-web/rag-chatbot-lokal)
+<a href="https://github.com/HeaddR-web/anfrage-eingang-n8n"><img src="assets/n8n.png" width="100%" alt="Der Ablauf in n8n. Darunter steht: Die KI sagt 120 m². In der Anfrage steht das nicht."></a>
 
-Mitarbeitende fragen, der Chatbot antwortet aus den Unterlagen der Firma. Jede Person bekommt nur Auskunft aus Ordnern, die sie auch öffnen darf. Alles läuft auf dem eigenen Rechner. In meinem kleinen Prüfset waren 30 von 30 Antworten richtig.
+### [Kundenanfragen lesen mit n8n](https://github.com/HeaddR-web/anfrage-eingang-n8n)
 
-<a href="https://github.com/HeaddR-web/rag-chatbot-lokal"><img src="assets/chatbot.png" width="75%" alt="Der Monteur bekommt auf die Frage nach dem Materialaufschlag keine Auskunft, der Chef bekommt die Zahlen."></a>
+Eine KI trägt die Angaben aus der Anfrage in ein Formular ein. Weil KI manchmal etwas erfindet, sucht das Programm jede Angabe noch einmal im Text. Den Prozess gibt es auch als BPMN-Modell. Noch nicht im Einsatz.
 
-## [JobRadar](https://github.com/HeaddR-web/kmu-jobradar)
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/HeaddR-web/rag-chatbot-lokal"><img src="assets/chatbot.png" width="100%" alt="Der Monteur bekommt auf die Frage nach dem Materialaufschlag keine Auskunft, der Chef bekommt die Zahlen."></a>
+<h3><a href="https://github.com/HeaddR-web/rag-chatbot-lokal">Chatbot für Firmenunterlagen</a></h3>
+Er antwortet aus den Unterlagen der Firma. Jede Person erfährt nur, was sie sehen darf. Alles läuft auf dem eigenen Rechner.</td>
+<td width="50%" valign="top"><a href="https://headdr-web.github.io/projekte/#zettel"><img src="assets/klebezettel.png" width="100%" alt="An einem Satz auf einer Website klebt eine Anmerkung von Anna."></a>
+<h3><a href="https://github.com/HeaddR-web/klebezettel">Klebezettel für Websites</a></h3>
+Statt „das da oben ist zu klein“ klickt man auf die Stelle und schreibt die Anmerkung dorthin.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/HeaddR-web/kmu-jobradar"><img src="assets/jobradar.png" width="100%" alt="Liste mit Stellen und Firmen."></a>
+<h3><a href="https://github.com/HeaddR-web/kmu-jobradar">JobRadar</a></h3>
+Kleine Firmen schreiben Stellen oft nur auf ihre eigene Website. JobRadar findet sie und bewertet, wie gut sie passen.</td>
+<td width="50%" valign="top"><a href="https://github.com/HeaddR-web/agentic-workspace"><img src="assets/pruefwerkzeuge.png" width="100%" alt="Drei Meldungen eines KI-Agenten und das Ergebnis des Tests. Zwei von drei stimmen nicht."></a>
+<h3><a href="https://github.com/HeaddR-web/agentic-workspace">Prüfwerkzeuge für KI-Agenten</a></h3>
+KI-Agenten melden Arbeit manchmal zu früh als fertig. Das Werkzeug führt zu jeder Meldung einen Test aus.</td>
+</tr>
+</table>
 
-Kleine Firmen schreiben Stellen oft nur auf ihre eigene Website. JobRadar sucht Firmen im Umkreis und liest ihre Karriereseiten. Zu jeder Stelle steht dabei, wie gut sie zum eigenen Profil passt.
-
-<a href="https://github.com/HeaddR-web/kmu-jobradar"><img src="assets/jobradar.png" width="100%" alt="Liste mit Stellen, Firma, Ort und Bewertung in Prozent."></a>
-
-## Außerdem
-
-- [Prüfwerkzeuge für KI-Agenten](https://github.com/HeaddR-web/agentic-workspace) führen zu jeder „erledigt“-Meldung einen Test aus. Ich benutze sie täglich.
-- Ein Ausschreibungs-Scout sammelt Ausschreibungen aus mehreren Portalen und bewertet sie. Er ist in einer KI-Taskforce bei meinem Arbeitgeber entstanden, der Code ist nicht öffentlich.
-- Kundenwebsites, zum Beispiel [3ddib.de](https://www.3ddib.de).
+Außerdem: ein Ausschreibungs-Scout aus einer KI-Taskforce bei meinem Arbeitgeber, dessen Code nicht öffentlich ist, und Kundenwebsites wie [3ddib.de](https://www.3ddib.de). Alle Firmen in den Beispielen sind erfunden.
 
 ## Wie ich arbeite
 
 Ich kläre den Ablauf und lege fest, was das Programm tun soll und was es nie tun darf. Den Code schreibt überwiegend Claude Code. Ich prüfe das Ergebnis und entscheide, ob es in den Einsatz geht.
 
-Ich arbeite vor allem mit n8n, Python, Claude Code und BPMN 2.0. Zertifikate: IREB CPRE Foundation Level, Professional Scrum Master I, Professional Scrum Product Owner I.
+Ich arbeite vor allem mit n8n, Python, Claude Code und BPMN 2.0.

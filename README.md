@@ -8,7 +8,7 @@ Business Analyst in Ingolstadt. Ich baue Programme mit KI. Drei davon kann man o
 
 ### [Rechnungsversand für eine Tankstelle](https://github.com/HeaddR-web/rechnungs-versand)
 
-Die Tankstelle hat jede Monatsrechnung gedruckt und mit der Post verschickt. Jetzt liest das Programm die PDFs, findet den Kunden und verschickt die Mail. Was nicht eindeutig ist, bleibt liegen. Im Einsatz seit Dezember 2026.
+Die Tankstelle hat jede Monatsrechnung gedruckt und mit der Post verschickt. Jetzt ordnet das Programm jede PDF dem richtigen Kunden zu und verschickt sie per Mail. Was nicht eindeutig ist, bleibt liegen. Im Einsatz seit Dezember 2026.
 
 ## Zertifikate
 
